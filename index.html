@@ -85,8 +85,19 @@
       </footer>
     </div>
 
+    <div id="productModal" class="modal" style="display:none;">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <img id="modalImage" src="" alt="" class="modal-image" />
+        <h2 id="modalName"></h2>
+        <h4 id="modalBrand"></h4>
+        <p id="modalDescription"></p>
+      </div>
+    </div>
+
     <!-- secrets.js can be removed when using Cloudflare Workers for API requests -->
     <script src="secrets.js"></script>
     <script src="script.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
   </body>
 </html>
